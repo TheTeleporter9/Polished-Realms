@@ -1,0 +1,4 @@
+name: polishedRealms
+version: '1.0-SNAPSHOT'
+main: org.rblf.polishedRealms.PolishedRealms
+api-version: '1.21'
